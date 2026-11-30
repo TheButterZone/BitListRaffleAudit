@@ -29,7 +29,7 @@ Options:
 ```
 
 ## Test example:
-`./raffle_audit -participants test_participants.txt --verify 00000000000000000001c06ea254f586aa8976278188c11fbc4231b19aa6a8de --analyze`
+`./raffle_audit --participants test_participants.txt --verify 00000000000000000001c06ea254f586aa8976278188c11fbc4231b19aa6a8de --analyze`
 
 Loaded 5 participants from test_participants.txt
 
