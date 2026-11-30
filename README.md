@@ -107,7 +107,7 @@ Total seeds examined: 4294967296
 
 `node verify.js`
 
-or paste the contents into https://playcode.io/javascript
+or paste the contents into https://playcode.io/javascript-template
 
 Result:
 
